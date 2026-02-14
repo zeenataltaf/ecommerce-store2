@@ -1,0 +1,19 @@
+"use client";
+
+import Section from "@/components/Section";
+import ProductCard from "@/components/ProductCard";
+import { products } from "@/data/products";
+
+export default function Products() {
+  return (
+    <Section id="products">
+      <h2 className="text-3xl font-bold mb-10">Products</h2>
+
+      <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+        {products.map(product => (
+          <ProductCard key={product.id} product={product} />
+        ))}
+      </div>
+    </Section>
+  );
+}
